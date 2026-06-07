@@ -33,13 +33,13 @@ jobs:
 
       - name: Install cargo-audit
         # taiki-e/install-action@v2
-        uses: taiki-e/install-action@b5fddbb5361bce8a06fb168c9d403a6cc552b084
+        uses: taiki-e/install-action@56545b37b57562edd73171cb6c62cc509db4c34e
         with:
           tool: cargo-audit
 
       - name: Install cargo-deny
         # taiki-e/install-action@v2
-        uses: taiki-e/install-action@b5fddbb5361bce8a06fb168c9d403a6cc552b084
+        uses: taiki-e/install-action@56545b37b57562edd73171cb6c62cc509db4c34e
         with:
           tool: cargo-deny
 
